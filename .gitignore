@@ -1,0 +1,12 @@
+*.apk
+*.apk.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.gguf
+*.safetensors
+*.dpapi
+.release/
+.env
