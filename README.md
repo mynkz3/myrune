@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://myrune.pages.dev/">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/mynkz3/myrune/releases/tag/v0.4.0">Download for Android</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mynkz3/myrune/releases/tag/v0.5.0">Download for Android</a> &nbsp;·&nbsp;
   <a href="https://github.com/mynkz3/myrune/issues">Feedback</a>
 </p>
 
@@ -21,11 +21,11 @@
 
 ## Get MyRune
 
-MyRune runs compatible GGUF language models directly on your Android device. Once you have installed the app and imported a model, chat works without an internet connection or an account.
+MyRune runs compatible GGUF language models directly on your Android device. Once you have installed the app and a model, chat works without an internet connection or an account.
 
-**[Download MyRune 0.4.0 for Android](https://github.com/mynkz3/myrune/releases/download/v0.4.0/MyRune-0.4.0-arm64.apk)** · 18.6 MB · First public preview · [Release notes](https://github.com/mynkz3/myrune/releases/tag/v0.4.0)
+**[Download MyRune 0.5.0 for Android](https://github.com/mynkz3/myrune/releases/download/v0.5.0/MyRune-0.5.0-arm64.apk)** · 18.7 MB · Public preview · [Release notes](https://github.com/mynkz3/myrune/releases/tag/v0.5.0)
 
-This preview passed desktop automated tests and packaging checks. Physical-device testing of the new UI is still in progress. If you're upgrading from a development-signed build, export chats and preserve your model downloads first. The public release begins a new signing identity and cannot be installed over a development-signed version.
+This preview passed desktop automated tests and packaging checks. Physical-device testing of this version is pending. Install over the public 0.4.0 build to keep your chats and models. If you're upgrading from a development-signed build, export chats and preserve your model downloads first. Android cannot update a development-signed build with the public signing key.
 
 | Requirement | Details |
 | --- | --- |
@@ -34,15 +34,17 @@ This preview passed desktop automated tests and packaging checks. Physical-devic
 | Memory | Depends on the model, context and available device RAM. An 8 GB phone is a useful starting point. |
 | Storage | App is approximately 19 MB. Models and optional vision projectors require additional storage. |
 | Context | Up to 32,768 tokens, subject to model support and available RAM. |
-| Network | Inference runs offline. Use your browser or a USB cable to obtain models. |
+| Network | Chat runs offline. Optional in-app downloads use Hugging Face over HTTPS. Local import works offline. |
 
 ### Install in three steps
 
 1. Open [Releases](https://github.com/mynkz3/myrune/releases), download the signed ARM64 APK and open it using Android's package installer. Android may ask you to allow installation from your browser or file manager.
-2. Download a compatible **GGUF** model from the model library below. You can also transfer your own model from a computer over USB.
-3. In MyRune, tap the model selector, open **Manage models**, and select **Import GGUF from device**. Once the import finishes, select the model to start chatting.
+2. Tap **Add a model** or open **Select model → Manage models**. Tap **Download** beside **MARVIN-1** (1.32 GB). You can pause and resume the download. The app checks each file’s SHA-256 before installing it.
+3. Tap **Use model** to start chatting. For photos, also download the matching vision projector and select **Use model** again.
 
-Allow enough free storage for both the downloaded file and the copy imported into MyRune's private storage. After importing successfully, you can remove the original download if you need the space.
+Downloads wait for an unmetered network by default. To use mobile data, disable **Unmetered downloads only** in Settings before starting. For queued downloads, pause and resume after changing the setting.
+
+For offline setup, transfer a compatible GGUF by USB or use the links below. Choose **Import GGUF from device** in the model library. Allow space for both the original file and the copy in MyRune’s private storage.
 
 ## Designed for everyday use
 
@@ -90,7 +92,7 @@ The runtime uses separate prefill and decode threadpools, memory-aware context l
 
 ## Your data
 
-The published app runs its inference entirely on the phone. Chat history and imported model files are stored on your device. Temporary chats use an in-memory session and disable persistent tools. Optional share and export actions are initiated by you.
+The app runs inference entirely on the phone. If you start a model download, Hugging Face and its delivery network receive the file request and your IP address. Download requests contain no chat content. Chat history and imported model files are stored on your device. Temporary chats use an in-memory session and disable persistent tools. Optional share and export actions are initiated by you.
 
 Read our [privacy information and setup guides](https://myrune.pages.dev/).
 
@@ -101,10 +103,10 @@ Download APKs only from [this official repository](https://github.com/mynkz3/myr
 For example, in PowerShell, run the following.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\MyRune-0.4.0-arm64.apk
+Get-FileHash -Algorithm SHA256 -LiteralPath .\MyRune-0.5.0-arm64.apk
 ```
 
-Compare the result with [the published checksum](releases/v0.4.0/SHA256SUMS.txt). Android also verifies the signing certificate when installing updates. The [production certificate fingerprint](RELEASE_SIGNER_SHA256.txt) is available for independent signature verification using Android SDK Build Tools.
+Compare the result with [the published checksum](releases/v0.5.0/SHA256SUMS.txt). Android also verifies the signing certificate when installing updates. The [production certificate fingerprint](RELEASE_SIGNER_SHA256.txt) is available for independent signature verification using Android SDK Build Tools.
 
 For bug reports, include your Android version, phone model, MyRune version and the GGUF filename. Please avoid sharing private conversations, documents or photos in public issues.
 
