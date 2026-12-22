@@ -1,0 +1,1 @@
+c70a0e2e0256a6a15e57df1c61601e212f9d1a41e36bdbcd68abb1d31940bd74  MyRune-0.5.0-arm64.apk
