@@ -62,10 +62,12 @@ Choose a model that fits your phone and your task. Models are distributed separa
 
 | Model | Approximate size | Suggested use |
 | --- | ---: | --- |
-| MARVIN-1 · Q4_K_M | 1.32 GB | Our fine-tuned everyday assistant. Public weights are planned. |
+| [MARVIN-1 · Q4_K_M](https://huggingface.co/mynkz3/marvin-1/resolve/daf669c0b394f17b416acede78829f6b18afd736/MARVIN-1-Q4_K_M.gguf?download=true) | 1.32 GB | Our fine-tuned everyday assistant. |
 | [Qwen3.5-0.8B · Q8_0](https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/blob/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/Qwen3.5-0.8B-Q8_0.gguf) | 834 MB | A compact starting point for chat and simple tasks. |
 | [MiniCPM5-2B · Q4_K_M](https://huggingface.co/openbmb/MiniCPM5-2B-GGUF/blob/8ad02b786ab81e33d465e1c80562640c55ab2877/MiniCPM5-2B-Q4_K_M.gguf) | 1.56 GB | A larger local chat model to try for writing and explanations. |
 | Custom GGUF | Varies | Bring compatible decoder-only models from sources you trust. |
+
+For photo questions with MARVIN-1, import its [matching 671 MB vision projector](https://huggingface.co/mynkz3/marvin-1/resolve/daf669c0b394f17b416acede78829f6b18afd736/mmproj-MARVIN-1-Q4_K_M.gguf?download=true). Keep the filenames `MARVIN-1-Q4_K_M.gguf` and `mmproj-MARVIN-1-Q4_K_M.gguf` unchanged. Find the [MARVIN-1 model card, license and checksums](https://huggingface.co/mynkz3/marvin-1) on Hugging Face.
 
 For photo questions with Qwen3.5-0.8B, also import its [matching 116 MB vision projector](https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/blob/1c0b5292de5ccd62235595d1557c0d70d46c3d9d/mmproj-Qwen3.5-0.8B-Q8_0.gguf). Keep the matching names `Qwen3.5-0.8B-Q8_0.gguf` and `mmproj-Qwen3.5-0.8B-Q8_0.gguf`.
 
