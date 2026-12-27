@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://myrune.pages.dev/">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/mynkz3/myrune/releases/tag/v0.5.0">Download for Android</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mynkz3/myrune/releases/tag/v0.5.1">Download for Android</a> &nbsp;·&nbsp;
   <a href="https://github.com/mynkz3/myrune/issues">Feedback</a>
 </p>
 
@@ -23,9 +23,9 @@
 
 MyRune runs compatible GGUF language models directly on your Android device. Once you have installed the app and a model, chat works without an internet connection or an account.
 
-**[Download MyRune 0.5.0 for Android](https://github.com/mynkz3/myrune/releases/download/v0.5.0/MyRune-0.5.0-arm64.apk)** · 18.7 MB · Public preview · [Release notes](https://github.com/mynkz3/myrune/releases/tag/v0.5.0)
+**[Download MyRune 0.5.1 for Android](https://github.com/mynkz3/myrune/releases/download/v0.5.1/MyRune-0.5.1-arm64.apk)** · Build 8 · 18.7 MB · Public preview · [Release notes](https://github.com/mynkz3/myrune/releases/tag/v0.5.1)
 
-This preview passed desktop automated tests and packaging checks. Physical-device testing of this version is pending. Install over the public 0.4.0 build to keep your chats and models. If you're upgrading from a development-signed build, export chats and preserve your model downloads first. Android cannot update a development-signed build with the public signing key.
+This preview passed desktop automated tests and packaging checks. Physical-device testing of this version is pending. Install over the public 0.4.0 or 0.5.0 build to keep your chats and models. If you're upgrading from a development-signed build, export chats and preserve your model downloads first. Android cannot update a development-signed build with the public signing key.
 
 | Requirement | Details |
 | --- | --- |
@@ -103,11 +103,11 @@ Download APKs only from [this official repository](https://github.com/mynkz3/myr
 For example, in PowerShell, run the following.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\MyRune-0.5.0-arm64.apk
+Get-FileHash -Algorithm SHA256 -LiteralPath .\MyRune-0.5.1-arm64.apk
 ```
 
-Compare the result with [the published checksum](releases/v0.5.0/SHA256SUMS.txt). Android also verifies the signing certificate when installing updates. The [production certificate fingerprint](RELEASE_SIGNER_SHA256.txt) is available for independent signature verification using Android SDK Build Tools.
+Compare the result with [the published checksum](releases/v0.5.1/SHA256SUMS.txt). Android also verifies the signing certificate when installing updates. The [production certificate fingerprint](RELEASE_SIGNER_SHA256.txt) is available for independent signature verification using Android SDK Build Tools.
 
-For bug reports, include your Android version, phone model, MyRune version and the GGUF filename. Please avoid sharing private conversations, documents or photos in public issues.
+For bug reports, include your Android version, phone model, MyRune version and build number from **Settings**, and the GGUF filename. Please avoid sharing private conversations, documents or photos in public issues.
 
 This repository is the public distribution home for MyRune. The application, engine and harness development repositories are maintained privately. See [third-party notices](THIRD_PARTY_NOTICES.md) for credits and license information.
